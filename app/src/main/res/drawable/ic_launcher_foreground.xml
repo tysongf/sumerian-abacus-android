@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Corner wedge (Winkelhaken, 10) -->
+    <path android:fillColor="#30200F" android:pathData="M33,54 L55,40 L45,54 Z" />
+    <path android:fillColor="#583922" android:pathData="M33,54 L45,54 L55,68 Z" />
+    <!-- Vertical wedge (DIŠ, 1) -->
+    <path android:fillColor="#30200F" android:pathData="M58,36 L76,36 L69.5,46 L64.5,46 Z" />
+    <path android:fillColor="#583922" android:pathData="M64.5,46 L69.5,46 L67,74 Z" />
+</vector>
